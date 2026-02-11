@@ -1,0 +1,74 @@
+body {
+    background-color: #ffebee;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+h1 {
+    color: #d32f2f;
+    font-size: 3rem;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#yesButton {
+    background-color: #ff4081;
+    color: white;
+    margin-right: 10px;
+}
+
+#noButton {
+    background-color: #9e9e9e;
+    color: white;
+    position: absolute; /* Needed for the "jump" effect */
+}
+
+/* Gallery Styling */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+    max-width: 800px;
+}
+
+.memory-pic {
+    width: 100%;
+    border-radius: 15px;
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+#heartCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Allows you to click things 'under' the rain */
+    z-index: -1; /* Keeps it behind the photos */
+}
